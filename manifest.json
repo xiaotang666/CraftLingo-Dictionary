@@ -1,43 +1,50 @@
 {
   "schemaVersion": 1,
-  "tag": "2026-12-21",
-  "name": "CraftLingo 增强词典 2026-12-21",
-  "publishedAt": "2026-12-21T00:00:00+08:00",
-  "entryCount": 424655,
-  "contentHash": "d2388e0b7fe5d87dd7cfa3b038bb8baa18649714095f4595a4f1fb60b5920104",
+  "tag": "2026-12-28",
+  "name": "CraftLingo 增强词典 2026-12-28",
+  "publishedAt": "2026-12-28T00:00:00+08:00",
+  "entryCount": 424712,
+  "contentHash": "c0218573a03a087035cb8845c56093489e0b3c75e6b2868033ed7cbf7738141a",
   "full": {
-    "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-21/full-2026-12-21.db.zst",
-    "sha256": "f87812d5058562b76bd1e1641d1bdc3897009ca0f1f460b4768aeb583aac9a9e",
-    "size": 17833517,
+    "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-28/full-2026-12-28.db.zst",
+    "sha256": "743db8e6c989c90a2497b43baeaa34f9a16cae9937491fbe57de1f260d669df6",
+    "size": 17836942,
     "compression": "zstd"
   },
   "increments": [
     {
+      "fromTag": "2026-12-21",
+      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-28/inc-2026-12-21-2026-12-28.sql.zst",
+      "sha256": "9382c6b6dbf4929730fb2cbda6e6d8fa68eedf54dd724805fac12ba9b395cea5",
+      "size": 23596,
+      "compression": "zstd"
+    },
+    {
       "fromTag": "2026-12-14",
-      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-21/inc-2026-12-14-2026-12-21.sql.zst",
-      "sha256": "47dd766ec3190cde50677a5b7134447d59dfea2c8a842adc857447ed2764e2d8",
-      "size": 18395,
+      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-28/inc-2026-12-14-2026-12-28.sql.zst",
+      "sha256": "75468a5c8d80c18d9757fb08817ff056fb93926fe0eee6c2ea8cf58292ba49d4",
+      "size": 13839,
       "compression": "zstd"
     },
     {
       "fromTag": "2026-12-07",
-      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-21/inc-2026-12-07-2026-12-21.sql.zst",
-      "sha256": "61d9c609c684259608c12a59b4d86939bd4aafd65b3d3b3f7c8aba4571e4a596",
-      "size": 19479,
+      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-28/inc-2026-12-07-2026-12-28.sql.zst",
+      "sha256": "d345957c511351d5b1361a4353fe1e45d06e6ee7b042f8cbfef23cb68f895b77",
+      "size": 14877,
       "compression": "zstd"
     },
     {
       "fromTag": "2026-11-30",
-      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-21/inc-2026-11-30-2026-12-21.sql.zst",
-      "sha256": "edb862db6e5e37870f6343875797218789b96761d3271e8b7115e988c80e356e",
-      "size": 9054,
+      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-28/inc-2026-11-30-2026-12-28.sql.zst",
+      "sha256": "002c527e87df6d279bd5dcb3ed96cbbbfe770daa7b0991fbf604789b85d60420",
+      "size": 24939,
       "compression": "zstd"
     },
     {
       "fromTag": "2026-11-24",
-      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-21/inc-2026-11-24-2026-12-21.sql.zst",
-      "sha256": "089a47b6ad48f13d539ad4f51458c049f2953faad6ac115127ca6e45bf077abf",
-      "size": 19818,
+      "url": "https://github.com/xiaotang666/CraftLingo-Dictionary/releases/download/2026-12-28/inc-2026-11-24-2026-12-28.sql.zst",
+      "sha256": "5165acc72e4843da0119e5f8f3c7a2a6b1d216965f5f2a4796e4240ec42e6d61",
+      "size": 16105,
       "compression": "zstd"
     }
   ]
